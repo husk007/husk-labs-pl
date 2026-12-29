@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>huSk Labs: przejdź na husk-labs.com</title>
+<link rel="canonical" href="https://husk-labs.com/">
+<script>
+// Zachowuje ścieżkę: husk-labs.pl/en/ prowadzi do husk-labs.com/en/
+location.replace('https://husk-labs.com' + (/(^|\.)husk-labs\.pl$/.test(location.hostname) ? location.pathname : '/') + location.search + location.hash);
+</script>
+<meta http-equiv="refresh" content="0; url=https://husk-labs.com/">
+<meta name="theme-color" content="#0D1117">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+body { margin: 0; min-height: 100vh; box-sizing: border-box; padding: clamp(20px, 4.4vw, 64px); display: flex; flex-direction: column; justify-content: space-between; gap: 40px; background: #0D1117; color: #94A3B8; font: 18px/1.55 system-ui, sans-serif; }
+a { color: #FFFFFF; }
+p { margin: 0; }
+.made { display: flex; align-items: center; gap: 12px; font-size: 14px; }
+</style>
+</head>
+<body>
+<img src="/husk-logo-lockup-jasny.svg" alt="huSk" width="87" height="40">
+<p>Strona jest pod adresem <a href="https://husk-labs.com/">husk-labs.com</a>.<br><span lang="en">The site lives at <a href="https://husk-labs.com/en/">husk-labs.com/en</a>.</span></p>
+<p class="made"><img src="/husk-logo-sygnet-jasny.svg" alt="" width="24" height="24">Wykonano przez @husk</p>
+</body>
+</html>
